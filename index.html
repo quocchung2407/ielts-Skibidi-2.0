@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IELTS Skibidi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- FLOATING TEXT -->
+<div class="skibidi">💀 BAND 9 MODE 💀</div>
+<div class="skibidi">🔥 SKIBIDI IELTS 🔥</div>
+<div class="skibidi">🧠 SIGMA WRITING 🧠</div>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">🚽 IELTS SKIBIDI</div>
+    <div class="nav-links">
+        <a href="#content">Lộ Trình</a>
+        <a href="#pricing">Học Phí</a>
+        <button onclick="openForm()">Đăng Ký</button>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>IELTS SKIBIDI 🚽</h1>
+    <p>Cam Kết từ 0 lên 6.5 trong 15 ngày</p>
+    <a href="#content" class="btn">Sigma Start</a>
+</header>
+
+<!-- LỘ TRÌNH -->
+<section id="content">
+    <h2>🔥 Lộ Trình Luyện 4 Kỹ Năng Skibidi</h2>
+
+    <div class="card"><h3>📌 Phần 1</h3><p>Listening Skibidi</p></div>
+    <div class="card"><h3>📌 Phần 2</h3><p>Speaking Skibidi</p></div>
+    <div class="card"><h3>📌 Phần 3</h3><p>Reading Skibidi</p></div>
+    <div class="card"><h3>📌 Phần 4</h3><p>Writing Skibidi</p></div>
+</section>
+
+<!-- HỌC PHÍ -->
+<section id="pricing">
+    <h2>💸 Bảng Học Phí Sigma</h2>
+
+    <div class="card">
+        <h3>🚽 Skibidi Basic</h3>
+        <p>99.999.999 VND</p>
+    </div>
+
+    <div class="card">
+        <h3>🔥 Toilet Master</h3>
+        <p>199.999.999 VND</p>
+    </div>
+
+    <div class="card">
+        <h3>💀 Band 9 God Mode</h3>
+        <p>Miễn phí nếu bạn là Sigma</p>
+    </div>
+</section>
+
+<!-- MEME -->
+<section>
+    <h2>🖼 Teacher</h2>
+    <div class="meme-container">
+        <img src="meme1.jpg">
+        <img src="meme2.jpg">
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section>
+    <h2>🎥 Lecture Video</h2>
+    <div class="video-container">
+        <iframe src="https://www.youtube.com/embed/NLHxSg5As9s" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/GObMDnPCR1w" allowfullscreen></iframe>
+    </div>
+</section>
+
+<footer>
+    <p>chỉ với 2 jack 1 buổi (lộ trình 100 buổi)</p>
+    <p>xả nước là được 6.5 ielts skibidi</p>
+</footer>
+
+<!-- POPUP FORM -->
+<div id="registerForm" class="popup">
+    <div class="form-box">
+        <h2>🚽 Đăng Ký Sigma</h2>
+        <input type="text" placeholder="Tên tài khoản">
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="Số điện thoại">
+        <input type="password" placeholder="Mật khẩu">
+        <button onclick="createAccount()">Tạo Tài Khoản</button>
+        <span onclick="closeForm()">X</span>
+    </div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+function openForm(){
+    document.getElementById("registerForm").style.display="flex";
+}
+
+function closeForm(){
+    document.getElementById("registerForm").style.display="none";
+}
+
+function createAccount(){
+    document.getElementById("registerForm").innerHTML =
+    '<div class="success"><h2>🎉 Tạo tài khoản thành công 🎉</h2><img src="meme1.jpg" width="300"></div>';
+}
+</script>
+
+</body>
+</html>
